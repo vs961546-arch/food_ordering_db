@@ -43,5 +43,5 @@ DB_USER = os.environ.get("DB_USER"  )
 DB_PASSWORD = os.environ.get("DB_PASSWORD")
 DB_NAME = os.environ.get("DB_NAME" )
 import os
-
-DB_SSL_CA = os.getenv("DB_SSL_CA")
+DB_SSL_CA=/opt/render/project/src/ca.pem
+# DB_SSL_CA = os.getenv("DB_SSL_CA")
