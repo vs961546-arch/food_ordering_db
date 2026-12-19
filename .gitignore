@@ -1,0 +1,14 @@
+
+# Local database credentials
+backend/.env
+
+# Python runtime files
+**/__pycache__/
+*.py[cod]
+
+# Local virtual environment
+venv/ 
+*.pem
+.vscode/
+.idea/
+
